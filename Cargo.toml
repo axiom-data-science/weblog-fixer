@@ -7,3 +7,5 @@ edition = "2021"
 
 [dependencies]
 clap = { version = "4.5.60", features = ["derive", "cargo"] }
+chrono = "0.4"
+serde_json = "1"
